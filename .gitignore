@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Frontend build output and dependencies
+frontend/node_modules/
+frontend/dist/
+
+# Local MFA signing key (generated on first use; never commit)
+instance/mfa.key
+
+# Editor / OS noise
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+Desktop.ini
+
+# Local snapshots the verification harness writes to %TEMP% are outside the
+# tree; nothing else is generated in place, so the data files below are kept:
+# the loaders and verification/*.py read the workbooks and the dump directly.
